@@ -189,3 +189,7 @@ Model weights are hosted on Kaggle Model Hub (too large for GitHub):
 **Jatin Nahata Jain** — [Kaggle Profile](https://www.kaggle.com/jatinnahatajain)
 
 ---
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
